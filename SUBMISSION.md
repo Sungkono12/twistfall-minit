@@ -1,0 +1,4 @@
+# PlayCanvas + Minit Jam — Twistfall (theme: Twist and Change)
+- Official: https://forum.playcanvas.com/t/the-playcanvas-minit-jam-is-on/42983 + jam page https://minit.studio/events/playcanvas-game-jam-1 ($1,000: Best $400 + 5×$120 categories; enter on Minit Studio by 21 Dec 2026 11:00 UTC = 18:00 WIB; voting to 4 Jan, winners 7 Jan; one entry/creator, PlayCanvas only)
+- Build: genuine PlayCanvas engine via npm (src-main.js → bundle.js, offline, no CDN). NOTE: official Minit template was NOT used (execution-risk check failed on clone; deleted, not copied) — parent must check https://minit.studio/docs/playcanvas for required meta.json/SDK packaging before upload.
+- Parent browser steps: minit.studio signup (agentraman21) → create entry → upload zip (index.html+bundle.js+meta per guide) → verify playable in Minit preview → enter jam before 21 Dec 18:00 WIB.
